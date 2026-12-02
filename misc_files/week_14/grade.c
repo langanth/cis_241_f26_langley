@@ -2,8 +2,9 @@
 #include <stdlib.h>
 
 int main(void){
+
 	char grade = 'A';
-	printf("Please enter in your letter grade: ");
+	printf("Plese enter in your letter grade: ");
 	scanf(" %c\n", &grade);
 	printf("You entered: %c\n", grade);
 
@@ -16,13 +17,10 @@ int main(void){
 			printf("Congrats on passing!\n");
 			break;
 		case 'D':
-			printf("Ooof\n");
+			printf("Oof\n");
 			break;
 		case 'F':
-			printf("Yikes! Try again?\n");
-			break;
-		default:
-			printf("Invalid input\n");
+			printf("Well that happened.\n");
 			break;
 	}
 	return 0;
