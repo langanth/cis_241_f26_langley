@@ -1,5 +1,5 @@
 
-# Aruments
+# Arguments
 
 ## Arguments to Main
 - so far we've run all programs as `./executable_name` without any arguments
